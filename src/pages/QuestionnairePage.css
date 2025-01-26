@@ -1,0 +1,78 @@
+/* Корневая обёртка формы */
+.job-application-form {
+    max-width: 800px;         
+    margin: 20px auto;        
+    background-color: #fff;
+    padding: 20px;
+    border: 1px solid #ccc;  
+    border-radius: 8px;       
+    font-family: Arial, sans-serif;
+  }
+  
+  /* Заголовки внутри формы */
+  .job-application-form h2 {
+    margin-top: 1.5em;
+    margin-bottom: 0.5em;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #333;
+  }
+  
+  /* Общее оформление для меток (label) */
+  .job-application-form label {
+    display: inline-block;
+    margin-bottom: 0.4em;
+    font-weight: 600;
+  }
+  
+  /* Поля ввода: текстовые, дата, текстовые области */
+  .job-application-form input[type='text'],
+  .job-application-form input[type='date'],
+  .job-application-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font: inherit;    
+  }
+  
+  /* Для таблиц (трудовая деятельность, родственники) */
+  .job-application-form table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 1rem;
+  }
+  
+  .job-application-form th,
+  .job-application-form td {
+    border: 1px solid #ccc;
+    padding: 8px;
+  }
+  
+  /* Кнопки */
+  .job-application-form button[type="button"],
+  .job-application-form button[type="submit"] {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 8px 16px;
+    margin-top: 10px;
+    margin-right: 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font: inherit;
+  }
+  
+  .job-application-form button[type="button"]:hover,
+  .job-application-form button[type="submit"]:hover {
+    background-color: #0056b3;
+  }
+  
+  /* Горизонтальная черта */
+  .job-application-form hr {
+    margin: 2rem 0;
+    border: none;
+    border-top: 1px solid #ccc;
+  }

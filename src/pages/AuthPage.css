@@ -1,0 +1,79 @@
+.auth-container {
+    max-width: 400px;        
+    margin: 60px auto;        
+    padding: 30px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+  }
+  
+  /* Заголовок (название страницы) */
+  .auth-title {
+    margin-bottom: 1.2rem;
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #333;
+  }
+  
+  /* Форма */
+  .auth-form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  /* Каждая группа полей (label + input) */
+  .auth-form-group {
+    margin-bottom: 1.2rem;
+  }
+  
+  /* Подпись к полю */
+  .auth-label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: #555;
+  }
+  
+  /* Поле ввода */
+  .auth-input {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font: inherit; 
+  }
+  
+  /* Кнопка */
+  .auth-button {
+    background-color: #007bff;
+    border: none;
+    color: #fff;
+    padding: 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font: inherit;
+    margin-top: 0.5rem;
+  }
+  
+  .auth-button:hover {
+    background-color: #0056b3;
+  }
+  
+  /* Дополнительная стилизация под ссылки / подсказки */
+  .auth-link {
+    display: block;
+    text-align: center;
+    margin-top: 1rem;
+  }
+  
+  .auth-link a {
+    color: #007bff;
+    text-decoration: none;
+  }
+  
+  .auth-link a:hover {
+    text-decoration: underline;
+  }
